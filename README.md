@@ -1,5 +1,7 @@
 # Paste Markdown objects
 
+This copy is maintained by [cyberianin](https://github.com/cyberianin) and forks the upstream [github/paste-markdown](https://github.com/github/paste-markdown) project. The source manifest declares version **1.3.3** of `@github/paste-markdown`; the npm install command below uses the upstream package.
+
 - Paste spreadsheet cells and HTML tables as a Markdown tables.
 - Paste URLs on selected text as Markdown links.
 - Paste text containing links as text containing Markdown links.
